@@ -1,0 +1,6 @@
+name: JapanEarthGeneratorDemo
+version: '0.1.0'
+main: jp.japanearth.g5.SyntheticIslandPlugin
+api-version: '1.21.11'
+load: STARTUP
+description: Synthetic-only terrain demonstration, no real-world geodata.
